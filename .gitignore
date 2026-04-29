@@ -1,0 +1,15 @@
+# Environments
+vevn/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+cache_data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
